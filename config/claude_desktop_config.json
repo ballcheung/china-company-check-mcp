@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "china-check": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://www.china-check.com/api/mcp/mcp"]
+    }
+  }
+}

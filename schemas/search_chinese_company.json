@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "name": "search_chinese_company",
+  "description": "Search for a mainland-China (PRC) company by name, brand, website domain, phone number, or Unified Social Credit Code. Returns matching companies with their companyId (pass it to get_company_snapshot), registration number, legal representative, registered capital, type, and province. Hong Kong entities and individuals are excluded.",
+  "inputSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["query"],
+    "properties": {
+      "query": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 100,
+        "description": "Company name, brand, website domain, phone number, or credit code"
+      },
+      "language": {
+        "type": "string",
+        "description": "ISO code for translated enum fields, e.g. \"en\", \"ru\", \"ar\", \"ja\". Default \"en\"."
+      }
+    }
+  }
+}

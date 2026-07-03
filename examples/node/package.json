@@ -1,0 +1,12 @@
+{
+  "name": "china-check-example-node",
+  "private": true,
+  "type": "module",
+  "description": "China-Check MCP quickstart (official MCP TypeScript SDK)",
+  "scripts": {
+    "start": "node quickstart.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}

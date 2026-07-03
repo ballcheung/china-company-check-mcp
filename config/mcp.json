@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "china-check": {
+      "type": "http",
+      "url": "https://www.china-check.com/api/mcp/mcp"
+    }
+  }
+}

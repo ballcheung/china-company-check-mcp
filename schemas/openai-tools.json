@@ -1,0 +1,49 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "search_chinese_company",
+      "description": "Search for a mainland-China (PRC) company by name, brand, website domain, phone number, or Unified Social Credit Code. Returns matching companies with their companyId (pass it to get_company_snapshot), registration number, legal representative, registered capital, type, and province. Hong Kong entities and individuals are excluded.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["query"],
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Company name, brand, website domain, phone number, or credit code (1-100 chars)"
+          },
+          "language": {
+            "type": "string",
+            "description": "ISO code for translated enum fields, e.g. \"en\", \"ru\", \"ar\", \"ja\". Default \"en\"."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_company_snapshot",
+      "description": "Get a FREE registration snapshot of a mainland-China company (legal name, legal representative, status, registered capital, credit code, address, business scope, industry). Accepts a companyId from search_chinese_company, or a company name query (the best match is used). Provide either companyId (preferred) or query.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "companyId": {
+            "type": "string",
+            "description": "Company id returned by search_chinese_company (preferred, exact; max 64 chars)"
+          },
+          "query": {
+            "type": "string",
+            "description": "Company name, used when companyId is not known (max 100 chars); resolves best match"
+          },
+          "language": {
+            "type": "string",
+            "description": "ISO code for translated enum fields and deep-link locale. Default \"en\"."
+          }
+        }
+      }
+    }
+  }
+]
